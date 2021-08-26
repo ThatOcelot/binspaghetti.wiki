@@ -1,1 +1,1 @@
-Welcome to the binspaghetti wiki!
+Welcome to the BinSpaghetti wiki!
