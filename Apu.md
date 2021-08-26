@@ -2,3 +2,4 @@
 
 # Releases
 * [21.08.25](https://github.com/ThatOcelot/binspaghetti/wiki/21.08.25)
+* [Release 2](https://github.com/ThatOcelot/binspaghetti/wiki/Undated-Release)
