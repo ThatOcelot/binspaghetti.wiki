@@ -1,0 +1,1 @@
+**BinSpaghetti** is a simple number convertor. It converts decimal and binary numbers. It has only had one release, 21.08.25, released on August 25, 2021.
