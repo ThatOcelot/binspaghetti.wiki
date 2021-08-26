@@ -1,0 +1,1 @@
+**BinSpaghetti Release 2** is the next release of [BinSpaghetti](https://github.com/ThatOcelot/binspaghetti/wiki/BinSpaghetti).
