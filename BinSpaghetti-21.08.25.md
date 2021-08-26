@@ -1,0 +1,1 @@
+**BinSpaghetti 21.08.25** is the first release of [BinSpaghetti](https://github.com/ThatOcelot/binspaghetti.wiki.git). It is simple, as it only allow conversion between decimal and binary numbers and does not have a true GUI. It was released on August 25, 2021.
