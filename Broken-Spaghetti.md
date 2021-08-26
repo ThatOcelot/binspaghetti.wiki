@@ -1,0 +1,1 @@
+**Broken Spaghetti** is the original version of [BinSpaghetti](https://github.com/ThatOcelot/binspaghetti/wiki/BinSpaghetti).
