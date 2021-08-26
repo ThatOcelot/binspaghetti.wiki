@@ -1,1 +1,1 @@
-**Experimental** is a name given to programs designed to text out potential new feature of BinSpaghetti.
+**Experimental** is a name given to programs designed to text out potential new feature of [BinSpaghetti](https://github.com/ThatOcelot/binspaghetti/wiki/BinSpaghetti). Experimental programs will be denoted by a lowercase e after the version number.
