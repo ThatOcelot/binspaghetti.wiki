@@ -5,4 +5,4 @@
 * [Broken Spaghetti](https://github.com/ThatOcelot/binspaghetti/wiki/Broken-Spaghetti)
 ## [Apu](https://github.com/ThatOcelot/binspaghetti/wiki/Apu) (2021)
 * [21.08.25](https://github.com/ThatOcelot/binspaghetti/wiki/21.08.25)
-* 21.08/09.??
+* [21.08/09.??](https://github.com/ThatOcelot/binspaghetti/wiki/21.08-09.%3F%3F)
