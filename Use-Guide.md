@@ -7,5 +7,5 @@ BinSpaghetti looks difficult to use, however, it is quite easy to use.
 
 # Use
 1. When you open you app, you will receive a prompt ("Do you want to convert to binary or decimal?"). Type "binary" or "decimal". (Only type your text lowercase, the program will not accept your wording if any letter is uppercase. This is an issue with Python, not with the code itself.)
-2. Type in the your number.
+2. Type in your number.
 3. Done.
