@@ -1,7 +1,7 @@
 BinSpaghetti looks difficult to use, however, it is quite easy to use.
 
 # Installation
-1. Install a Python IDE: We recommend [Visual Studio Code](https://code.visualstudio.com/).
+1. Install a Python IDE: We recommend [Visual Studio Code](https://code.visualstudio.com/) or [Replit](https://replit.com/).
 2. Download main.py.
 3. Run it in your IDE.
 
