@@ -9,3 +9,4 @@
 ## [Experimental](https://github.com/ThatOcelot/binspaghetti/wiki/Experimental)
 * [21.08.26e](https://github.com/ThatOcelot/binspaghetti/wiki/21.08.26e)
 * [21.08.30e](https://github.com/ThatOcelot/binspaghetti/wiki/21.08.30e)
+* [21.09.01e](https://github.com/ThatOcelot/binspaghetti/wiki/21.09.01e)
