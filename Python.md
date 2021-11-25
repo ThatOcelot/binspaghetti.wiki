@@ -1,1 +1,1 @@
-**Python** was the programming language used for [Apu](https://github.com/ThatOcelot/binspaghetti/wiki/Apu) (2021) releases.
+**Python** was the programming language used for [Apu](https://github.com/ThatOcelot/binspaghetti/wiki/Apu) (2021) releases. It was replaced by [JavaScript](https://github.com/ThatOcelot/binspaghetti/wiki/JavaScript) in 2022.
