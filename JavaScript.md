@@ -1,0 +1,1 @@
+**JavaScript** is the language used for all releases in [Bart](https://github.com/ThatOcelot/binspaghetti/wiki/Bart). It replaced [Python](https://github.com/ThatOcelot/binspaghetti/wiki/Python) as the main programming language for [BinSpaghetti](https://github.com/ThatOcelot/binspaghetti/wiki/BinSpaghetti).
