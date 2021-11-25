@@ -1,0 +1,1 @@
+**Python** was the programming language used for [Apu](https://github.com/ThatOcelot/binspaghetti/wiki/Apu) (2021) releases.
